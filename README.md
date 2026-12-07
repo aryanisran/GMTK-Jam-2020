@@ -1,10 +1,16 @@
+<div align="center">
+
 # WeedWhacker
 
-![Unity](https://img.shields.io/badge/Unity-2019.3.14f1-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-.NET-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![GMTK Game Jam 2020](https://img.shields.io/badge/GMTK%20Game%20Jam-2020-ff4f5e?style=for-the-badge)
+**A 2D top-down arcade shooter built in Unity for GMTK Game Jam 2020.**
 
-Source code for **WeedWhacker**, a 2D top-down arcade shooter built for **GMTK Game Jam 2020** by **Asdeph**.
+![GMTK Game Jam 2020](https://img.shields.io/badge/GMTK%20Game%20Jam-2020-ff4f5e?style=flat-square)
+[![C#](https://img.shields.io/badge/Language-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![Unity](https://img.shields.io/badge/Unity-2019.3.14f1-000000?style=flat-square&logo=unity&logoColor=white)](https://unity.com/)
+
+<img width="315" height="250" alt="image" src="https://github.com/user-attachments/assets/dc6003c5-5127-4dc3-a483-c41cdb56eb24" />
+
+</div>
 
 ---
 
@@ -14,7 +20,7 @@ Source code for **WeedWhacker**, a 2D top-down arcade shooter built for **GMTK G
 
 ---
 
-## Gameplay & Mechanics
+## Features
 
 - **Auto-Rotating Aim & Latched Movement**  
   Your character continuously rotates at an oscillating speed while directional inputs latch your movement vector, requiring constant adaptation as you navigate the arena.
@@ -35,10 +41,22 @@ Source code for **WeedWhacker**, a 2D top-down arcade shooter built for **GMTK G
 
 ## Controls
 
-| Action | Input |
+| Input | Action |
 | :--- | :--- |
-| **Steer / Change Direction** | `W` `A` `S` `D` or `Arrow Keys` |
-| **Shoot** | `Space` |
+| `W` `A` `S` `D` or `Arrow Keys` | Steer / Change Direction |
+| `Space` | Shoot |
+
+---
+
+## Tech Stack
+
+- **Engine:** Unity `2019.3.14f1`
+- **Language:** C#
+- **Key Packages:**
+  - `com.unity.2d.animation`, `com.unity.2d.pixel-perfect`, `com.unity.2d.sprite`, `com.unity.2d.tilemap`
+  - `com.unity.textmeshpro`
+  - `com.unity.ugui`
+  - `com.unity.timeline`
 
 ---
 
@@ -50,17 +68,15 @@ Source code for **WeedWhacker**, a 2D top-down arcade shooter built for **GMTK G
 
 ### Running Locally
 
-1. **Clone the repository**
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/aryanisran/GMTK-Jam-2020.git
    cd GMTK-Jam-2020
    ```
-
-2. **Open in Unity**
+2. **Open in Unity:**
    - Open **Unity Hub**, click **Add** (or **Open**), and select the cloned `GMTK-Jam-2020` folder.
    - Launch the project with Unity `2019.3.14f1`.
-
-3. **Play**
+3. **Play:**
    - Open `Assets/Scenes/Title Screen.unity` (or `Assets/Scenes/SampleScene.unity` to jump straight into gameplay) and press **Play** in the Unity Editor.
 
 ---
@@ -80,15 +96,3 @@ GMTK-Jam-2020/
 ├── Packages/             # Unity package manifest (2D, TextMeshPro, UGUI, etc.)
 └── ProjectSettings/      # Unity project configuration
 ```
-
----
-
-## Built With
-
-- **Engine:** Unity `2019.3.14f1`
-- **Language:** C#
-- **Key Packages:**
-  - `com.unity.2d.animation`, `com.unity.2d.pixel-perfect`, `com.unity.2d.sprite`, `com.unity.2d.tilemap`
-  - `com.unity.textmeshpro`
-  - `com.unity.ugui`
-  - `com.unity.timeline`
